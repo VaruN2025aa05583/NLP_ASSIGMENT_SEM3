@@ -1,0 +1,93 @@
+review_id,review_text,rating,review_date,app_version,clean_text
+REV_001,"The new UI looks clean and modern, super easy to navigate around the feed.",5.0,2026-11-15,v4.2,"The new UI looks clean and modern, super easy to navigate around the feed."
+REV_002,App crashes every time I try to upload a photo. Totally unusable after the latest update!,1.0,2026-11-15,v4.2,app crashes every time I try to upload a photo. Totally unusable after the latest update!
+REV_003,"Great features overall, especially the dark mode and quick sharing options.",5.0,2026-11-15,v4.2,"Great features overall, especially the dark mode and quick sharing options."
+REV_004,Search is way too slow. It takes forever to load results even on good Wi-Fi.,2.0,2026-11-15,v4.2,Search is way too slow. It takes forever to load results even on good Wi-Fi.
+REV_005,Customer support resolved my login issue in less than 10 minutes. Very impressed!,5.0,2026-11-15,v4.2,Customer support resolved my login issue in less than 10 minutes. Very impressed!
+REV_006,"I love the design, but the battery drain and lag make it hard to recommend.",2.0,2026-11-15,v4.2,"I love the design, but the battery drain and lag make it hard to recommend."
+REV_007,"Easy to use interface, my parents figured it out immediately.",5.0,2026-11-15,v4.2,"Easy to use interface, my parents figured it out immediately."
+REV_008,Why do you need access to my contacts and location just to view content? Huge privacy concern.,1.0,2026-11-15,v4.2,Why do you need access to my contacts and location just to view content? Huge privacy concern.
+REV_009,"Pretty decent app, does the job. Nothing extraordinary though.",3.0,2026-11-15,v4.2,"Pretty decent app, does the job. Nothing extraordinary though."
+REV_010,Notifications stopped working after updating to v4.2. Please fix this bug asap.,2.0,2026-11-15,v4.2,Notifications stopped working after updating to v4.2. Please fix this bug as soon as possible.
+REV_011,Love the app! Would give 5 stars if only the app didn't freeze on checkout.,4.0,2026-11-15,v4.2,Love the app! Would give 5 stars if only the app didn't freeze on checkout.
+REV_012,The layout is confusing and cluttered. I can never find the settings menu.,2.0,2026-11-15,v4.2,The layout is confusing and cluttered. I can never find the settings menu.
+REV_013,"Fast, reliable, and no annoying pop-ups. Best app in this category!",5.0,2026-11-15,v4.2,"Fast, reliable, and no annoying pop-ups. Best app in this category!"
+REV_014,Terrible customer service. Sent three emails about a billing error and got zero reply.,1.0,2026-11-15,v4.2,Terrible customer service. Sent three emails about a billing error and got zero reply.
+REV_015,"The sharing feature is awesome, really smooth integration with WhatsApp and Instagram.",5.0,2026-11-15,v4.2,"The sharing feature is awesome, really smooth integration with WhatsApp and Instagram."
+REV_016,App keeps logging me out randomly. Very frustrating experience.,1.0,2026-11-15,v4.2,app keeps logging me out randomly. Very frustrating experience.
+REV_017,Good performance on my older Android phone. No lags at all.,4.0,2026-11-15,v4.2,Good performance on my older Android phone. No lags at all.
+REV_018,Please add offline mode! I travel a lot and need to access saved items without internet.,4.0,2026-11-15,v4.2,Please add offline mode! I travel a lot and need to access saved items without internet.
+REV_019,The font size is way too small and there's no option to adjust it in settings.,2.0,2026-11-15,v4.2,The font size is way too small and there's no option to adjust it in settings.
+REV_020,"Nice update overall, though loading images still feels slightly sluggish.",4.0,2026-11-15,v4.2,"Nice update overall, though loading images still feels slightly sluggish."
+REV_021,WORST UPDATE EVER!! Freezes constantly and loses my drafts. Fix it!!,1.0,2026-11-15,v4.2,WORST UPDATE EVER! Freezes constantly and loses my drafts. Fix it!
+REV_022,Simple and intuitive. Everything is where you expect it to be.,5.0,2026-11-15,v4.2,Simple and intuitive. Everything is where you expect it to be.
+REV_023,Data usage is insanely high. Ate through 2GB in two days!,2.0,2026-11-15,v4.2,Data usage is insanely high. Ate through 2GB in two days!
+REV_024,"The app is okay, works most of the time but crashes occasionally.",3.0,2026-11-15,v4.2,"The app is okay, works most of the time but crashes occasionally."
+REV_025,"Great app for daily use, really like the new filter options.",5.0,2026-11-15,v4.2,"Great app for daily use, really like the new filter options."
+REV_026,Too many permissions requested on startup. Feels intrusive.,2.0,2026-11-15,v4.2,Too many permissions requested on startup. Feels intrusive.
+REV_027,"Customer care was polite, even though it took two days to fix my issue.",4.0,2026-11-15,v4.2,"Customer care was polite, even though it took two days to fix my issue."
+REV_028,I hate the new color scheme. The previous design was much better.,2.0,2026-11-15,v4.2,I hate the new color scheme. The previous design was much better.
+REV_029,Smooth animations and very responsive buttons. Great job developers!,5.0,2026-11-15,v4.2,Smooth animations and very responsive buttons. Great job developers!
+REV_030,Search bar doesn't show relevant results anymore. Broken feature.,1.0,2026-11-15,v4.2,Search bar doesn't show relevant results anymore. Broken feature.
+REV_031,"It's good, but needs a dark mode option and better export tools.",3.0,2026-11-15,v4.2,"It's good, but needs a dark mode option and better export tools."
+REV_032,Been using this app for a year. Extremely reliable and rarely glitches.,5.0,2026-11-15,v4.2,Been using this app for a year. Extremely reliable and rarely glitches.
+REV_033,App won't even open after installing. Stuck on splash screen.,1.0,2026-11-15,v4.2,app won't even open after installing. Stuck on splash screen.
+REV_034,"Love the convenience, hate the frequent crashes during video playback.",3.0,2026-11-15,v4.2,"Love the convenience, hate the frequent crashes during video playback."
+REV_035,Very helpful support team on live chat! Fixed my account in minutes.,5.0,2026-11-15,v4.2,Very helpful support team on live chat! Fixed my account in minutes.
+REV_036,Privacy policy is shady and you can't easily delete your account.,1.0,2026-11-15,v4.2,Privacy policy is shady and you can't easily delete your account.
+REV_037,Clean design and fast startup time. Definitely worth downloading.,5.0,2026-11-15,v4.2,Clean design and fast startup time. Definitely worth downloading.
+REV_038,Mediocre performance. Takes 5 seconds just to switch tabs.,2.0,2026-11-15,v4.2,Mediocre performance. Takes 5 seconds just to switch tabs.
+REV_039,"Great features, especially the cloud sync across devices.",5.0,2026-11-15,v4.2,"Great features, especially the cloud sync across devices."
+REV_040,Update wiped out my saved preferences. Very disappointing.,1.0,2026-11-15,v4.2,Update wiped out my saved preferences. Very disappointing.
+REV_041,"Easy onboarding process, didn't even need a tutorial.",5.0,2026-11-15,v4.2,"Easy onboarding process, didn't even need a tutorial."
+REV_042,Too many bugs lately. Developer needs to focus on stability over new features.,2.0,2026-11-15,v4.2,Too many bugs lately. Developer needs to focus on stability over new features.
+REV_043,Good app overall. Just wish the search filter had more options.,4.0,2026-11-15,v4.2,Good app overall. Just wish the search filter had more options.
+REV_044,The app is surprisingly lightweight and doesn't slow down my phone.,5.0,2026-11-15,v4.2,The app is surprisingly lightweight and doesn't slow down my phone.
+REV_045,I love the app! Literally the worst customer support though.,5.0,2026-11-15,v4.2,I love the app! Literally the worst customer support though.
+REV_046,"Works flawlessly, I guess, if you enjoy waiting 30 seconds for every page to load.",5.0,2026-11-15,v4.2,"Works flawlessly, I guess, if you enjoy waiting 30 seconds for every page to load."
+REV_047,App is totally broken for me. Crashes on launch.,4.0,2026-11-15,v4.2,app is totally broken for me. Crashes on launch.
+REV_048,Everything is great! No complaints at all.,1.0,2026-11-15,v4.2,Everything is great! No complaints at all.
+REV_049,Check out my promo link https://spam-link.example.com/free ! Also the app UI is nice.,4.0,2026-11-15,v4.2,Check out my promo link ! Also the app UI is nice.
+REV_050,performnce is gud but crashs sometimes when i uplod pics,3.0,2026-11-15,v4.2,performance is good but crashes sometimes when i upload photos
+REV_051,UI is aweosme!! sooo easy to use & fast :),5.0,2026-11-15,v4.2,UI is awesome! so easy to use fast
+REV_052,"The app freezes when I upload photos, pls fix!!",2.0,2026-11-15,v4.2,"The app freezes when I upload photos, please fix!"
+REV_053,New design is attractive and navigation is much easier now.,5.0,2026-11-15,v4.2,New design is attractive and navigation is much easier now.
+REV_054,Feature request: please add biometric login (fingerprint/Face ID) for better security.,4.0,2026-11-15,v4.2,Feature request please add biometric login fingerprint Face ID for better security.
+REV_055,Would love a widget for the home screen. Otherwise a solid app.,4.0,2026-11-15,v4.2,Would love a widget for the home screen. Otherwise a solid app.
+REV_056,Reliability has gone downhill. Used to be rock solid.,2.0,2026-11-15,v4.2,Reliability has gone downhill. Used to be rock solid.
+REV_057,Navigation menu is buried under too many taps. Poor usability.,2.0,2026-11-15,v4.2,Navigation menu is buried under too many taps. Poor usability.
+REV_058,Great privacy controls! I like that I can disable tracking easily.,5.0,2026-11-15,v4.2,Great privacy controls! I like that I can disable tracking easily.
+REV_059,Takes forever to sync data in the background.,2.0,2026-11-15,v4.2,Takes forever to sync data in the background.
+REV_060,Best user experience I've had on any mobile app this year!,5.0,2026-11-15,v4.2,Best user experience I've had on any mobile app this year!
+REV_061,"Decent app for basic tasks. Features are good, support is slow.",3.0,2026-11-22,v4.1,"Decent app for basic tasks. Features are good, support is slow."
+REV_062,Could be better. search is very slow and needs improvement.,2.0,2026-11-17,v4.1,Could be better. search is very slow and needs improvement.
+REV_063,Could be better. support never replies and needs improvement.,3.0,2026-11-26,v4.1,Could be better. support never replies and needs improvement.
+REV_064,"Really enjoying the strong privacy settings, though too many permissions asked.",4.0,2026-11-04,v4.1,"Really enjoying the strong privacy settings, though too many permissions asked."
+REV_065,Super smooth experience! easy navigation.,5.0,2026-11-24,v4.2,Super smooth experience! easy navigation.
+REV_067,"Decent app for basic tasks. Easy to use, no major bugs.",3.0,2026-11-28,v4.1,"Decent app for basic tasks. Easy to use, no major bugs."
+REV_068,Super smooth experience! new sharing options.,4.0,2026-11-07,v4.2,Super smooth experience! new sharing options.
+REV_070,Not happy with the recent update. battery drain is high.,2.0,2026-11-09,v4.1,Not happy with the recent update. battery drain is high.
+REV_071,"Really enjoying the dark mode feature, though battery drain is high.",4.0,2026-11-05,v4.2,"Really enjoying the dark mode feature, though battery drain is high."
+REV_072,"Really enjoying the helpful customer support, though confusing settings menu.",4.0,2026-11-12,v4.1,"Really enjoying the helpful customer support, though confusing settings menu."
+REV_073,"Really enjoying the reliable cloud sync, though app crashes on photo upload.",3.0,2026-11-21,v4.1,"Really enjoying the reliable cloud sync, though app crashes on photo upload."
+REV_075,Could be better. app crashes on photo upload and needs improvement.,3.0,2026-11-04,v4.2,Could be better. app crashes on photo upload and needs improvement.
+REV_076,Super smooth experience! fast loading speed.,4.0,2026-11-17,v4.1,Super smooth experience! fast loading speed.
+REV_077,Could be better. confusing settings menu and needs improvement.,2.0,2026-11-12,v4.1,Could be better. confusing settings menu and needs improvement.
+REV_078,Could be better. too many permissions asked and needs improvement.,,2026-11-12,v4.2,Could be better. too many permissions asked and needs improvement.
+REV_079,"Really enjoying the clean user interface, though battery drain is high.",3.0,2026-11-24,v4.2,"Really enjoying the clean user interface, though battery drain is high."
+REV_080,Decent app for basic tasks. Visit http://example.com/help for issues.,3.0,2026-11-09,v4.2,Decent app for basic tasks. Visit for issues.
+REV_082,Decent app for basic tasks. UI is fine but performance lags.,3.0,2026-11-19,v4.1,Decent app for basic tasks. UI is fine but performance lags.
+REV_085,"Really enjoying the reliable cloud sync, though support never replies.",4.0,2026-11-12,v4.2,"Really enjoying the reliable cloud sync, though support never replies."
+REV_086,Super smooth experience! reliable cloud sync.,,2026-11-24,v4.2,Super smooth experience! reliable cloud sync.
+REV_091,Not happy with the recent update. login keeps failing.,1.0,2026-11-02,v4.1,Not happy with the recent update. login keeps failing.
+REV_092,Not happy with the recent update. search is very slow.,1.0,2026-11-02,v4.1,Not happy with the recent update. search is very slow.
+REV_093,"Really enjoying the easy navigation, though app crashes on photo upload.",3.0,2026-11-19,v4.1,"Really enjoying the easy navigation, though app crashes on photo upload."
+REV_095,Not happy with the recent update. confusing settings menu.,2.0,2026-11-15,v4.2,Not happy with the recent update. confusing settings menu.
+REV_096,Decent app for basic tasks. gud design but a bit buggy,3.0,2026-11-03,v4.1,Decent app for basic tasks. good design but a bit buggy
+REV_097,Could be better. frequent freezing and needs improvement.,2.0,2026-11-12,v4.2,Could be better. frequent freezing and needs improvement.
+REV_098,"Really enjoying the reliable cloud sync, though confusing settings menu.",3.0,2026-11-22,v4.2,"Really enjoying the reliable cloud sync, though confusing settings menu."
+REV_101,Not happy with the recent update. app crashes on photo upload.,1.0,2026-11-01,v4.2,Not happy with the recent update. app crashes on photo upload.
+REV_102,"Really enjoying the new sharing options, though frequent freezing.",4.0,2026-11-18,v4.1,"Really enjoying the new sharing options, though frequent freezing."
+REV_105,"Really enjoying the easy navigation, though too many permissions asked.",4.0,2026-11-20,v4.1,"Really enjoying the easy navigation, though too many permissions asked."
+REV_106,"Really enjoying the fast loading speed, though frequent freezing.",,2026-11-24,v4.2,"Really enjoying the fast loading speed, though frequent freezing."
+REV_107,Super smooth experience! helpful customer support.,5.0,2026-11-13,v4.1,Super smooth experience! helpful customer support.
